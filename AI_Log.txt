@@ -1,0 +1,39 @@
+AI ASSISTANCE LOG
+
+Student: Tayyaba Rasool
+Course: Data Analytics with Capstone Project
+Project: Week 1 – Environment, APIs, Git and Data Sourcing
+AI Tool: ChatGPT (GPT-6.2)
+Dates: December 10–11, 2026
+
+1. ENVIRONMENT SETUP
+
+AI Assistance: Software installation commands, dependency troubleshooting, library import testing and version verification code.
+
+Manual Verification: Installed the required software and libraries, executed the notebook and confirmed that no broken requirements were found.
+
+2. ALPHA VANTAGE API
+
+AI Assistance: Python code generation, API parameter explanations, secure API key handling, JSON interpretation, DataFrame conversion and CSV export.
+
+Manual Verification: Successfully connected to the API, received HTTP status 200, retrieved 100 AAPL trading records and generated aapl_sample.csv.
+
+3. YAHOO FINANCE
+
+AI Assistance: Python download code, parameter explanations and interpretation of the returned data structure.
+
+Manual Verification: Successfully retrieved 127 trading records with six data columns.
+
+4. GIT AND GITHUB
+
+AI Assistance: Repository configuration, folder organization, Git commands, .gitignore configuration, README drafting and troubleshooting.
+
+Manual Verification: Created the GitHub repository, initialized the local repository and successfully completed three Git commits.
+
+5. PROMPT RECORD
+
+The original ChatGPT conversation titled "Assignment Checklist" contains the prompts, responses, code examples and troubleshooting interactions.
+
+6. DECLARATION
+
+AI was used for explanations, code generation, documentation drafting and technical guidance. I manually implemented the instructions, executed the commands and verified the reported results.
