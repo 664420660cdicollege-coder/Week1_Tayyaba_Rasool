@@ -28,12 +28,84 @@ Manual Verification: Successfully retrieved 127 trading records with six data co
 
 AI Assistance: Repository configuration, folder organization, Git commands, .gitignore configuration, README drafting and troubleshooting.
 
-Manual Verification: Created the GitHub repository, initialized the local repository and successfully completed three Git commits.
+Manual Verification: Created the GitHub repository, initialized the local repository, successfully completed five Git commits and pushed the sourcing strategy document to GitHub.
 
-5. PROMPT RECORD
+5. DATA SOURCING STRATEGY
+
+AI Assistance: Comparison of Alpha Vantage, Yahoo Finance, Nasdaq Data Link and FRED, including data coverage, update frequency, licensing considerations and limitations. AI recommended Yahoo Finance as the primary source and Alpha Vantage as a fallback.
+
+Manual Verification: Tested Alpha Vantage and Yahoo Finance through Python. Prepared the one-page SSD.pdf and successfully committed and pushed it to GitHub. Provider licensing terms require further verification.
+
+6. DATA COLLECTION
+
+AI Assistance: Python code development, ticker selection, historical data retrieval, CSV export and indentation troubleshooting.
+
+Manual Verification: Executed download_data.py and successfully retrieved 127 records for each of the five tickers: AAPL, MSFT, TSLA, AMZN and GOOG. Confirmed that all five CSV files were saved in the data/raw directory, containing a combined total of 635 records.
+
+7. DATA VALIDATION
+
+AI Assistance: Python validation code, missing value checks, duplicate detection, date validation, OHLC consistency checks, trading calendar comparison and numerical data type verification.
+
+Manual Verification: Executed validate_data.py locally. Confirmed that all five datasets contained 127 records, seven columns, zero missing values and zero duplicate rows. Advanced validation confirmed zero missing trading sessions for AMZN and GOOG.
+
+8. REPORT PREPARATION
+
+AI Assistance: Drafting, organization and formatting guidance for SSD.pdf and Data_Validation_Report.pdf.
+
+Manual Verification: Prepared both documents in Microsoft Word and exported them as one-page PDF files.
+
+9. PROMPT RECORD
 
 The original ChatGPT conversation titled "Assignment Checklist" contains the prompts, responses, code examples and troubleshooting interactions.
 
-6. DECLARATION
+INTERACTION 1: DATA SOURCING STRATEGY
+
+Actual Prompt: "nxt" (continuation of the data sourcing strategy task).
+
+AI Response: Recommended comparing four financial data providers: Alpha Vantage, Yahoo Finance, Nasdaq Data Link and FRED. Suggested Yahoo Finance as the primary source and Alpha Vantage as a fallback.
+
+Manual Verification: Successfully tested both APIs and prepared SSD.pdf. Licensing verification remains outstanding.
+
+INTERACTION 2: DOWNLOAD SCRIPT DEBUGGING
+
+Actual Prompt: Uploaded screenshots of the Python script and terminal displaying an IndentationError.
+
+AI Response: "The Python error is: IndentationError: unexpected indent." AI identified incorrect indentation and provided corrected code.
+
+Manual Verification: Corrected the indentation and executed the script successfully. All five datasets contained 127 records each.
+
+INTERACTION 3: INITIAL DATA VALIDATION
+
+Actual Prompt: "nxt" (continuation of the data validation task).
+
+AI Response: Recommended using pandas functions including isnull(), duplicated(), len() and read_csv() to inspect dataset completeness and structure.
+
+Manual Verification: Executed validate_data.py and confirmed zero missing values and zero duplicate rows across all five datasets.
+
+INTERACTION 4: ADVANCED DATA VALIDATION
+
+Actual Prompt: Uploaded a screenshot showing the initial validation results for all five tickers.
+
+AI Response: Recommended checking invalid dates, duplicate dates, chronological order, non-positive prices, negative volume and OHLC consistency.
+
+Manual Verification: Executed the additional validation code and reviewed the terminal results.
+
+INTERACTION 5: MISSING TRADING DATES
+
+Actual Prompt: Uploaded a screenshot confirming successful installation of pandas_market_calendars.
+
+AI Response: Recommended comparing the actual dataset dates against the NASDAQ trading calendar using expected_dates.difference(actual_dates).
+
+Manual Verification: Executed the updated validation script. The visible results for AMZN and GOOG confirmed 127 expected trading sessions, zero missing trading dates and valid numerical data types.
+
+INTERACTION 6: DOCUMENTATION REVIEW
+
+Actual Prompt: Uploaded SSD.pdf and subsequently asked, "what to write instead in word".
+
+AI Response: Recommended replacing the instructional verification paragraph with a factual description of completed API testing and acknowledging that licensing verification remained outstanding.
+
+Manual Verification: Updated the sourcing strategy document and successfully committed it to GitHub.
+
+10. DECLARATION
 
 AI was used for explanations, code generation, documentation drafting and technical guidance. I manually implemented the instructions, executed the commands and verified the reported results.

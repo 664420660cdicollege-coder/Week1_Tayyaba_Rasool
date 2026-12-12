@@ -1,29 +1,29 @@
 # Financial Data Analytics Capstone Project
 
-**Student:** Tayyaba Rasool  
-**Course:** Data Analytics with Capstone Project  
-**Project 1:** Environment, APIs, Git, and Data Sourcing
+**Student:** Tayyaba Rasool
+**Course:** Data Analytics with Capstone Project
+**Week 1:** Environment, APIs, Git, and Data Sourcing
 
 ## AI Assistance Declaration
 
-I used ChatGPT (GPT-6.2) on December 10–11, 2026, for environment troubleshooting, API code assistance, project organization, Git configuration, and documentation assistance.
+ChatGPT (GPT-6.2) was used on December 10–12, 2026, for environment setup, Python code generation, troubleshooting, API integration, Git configuration, data validation and documentation drafting.
 
-Prompts used: See AI_Log.txt for the interaction record.
+Prompts and responses: See AI_Log.txt for the interaction record.
 
-Verification: I manually installed the software, executed the Python scripts, tested API connectivity, verified CSV generation, and checked the Git repository configuration.
+Manual Verification: Software was installed locally, Python scripts and notebooks were executed, CSV files were inspected, validation results were reviewed and GitHub connectivity was confirmed.
 
 ## Project Overview
 
-This project establishes a development environment and financial data collection pipeline for stock market analysis using Python, financial APIs, and GitHub.
+This project establishes a Python development environment and financial data collection pipeline for historical stock market analysis using financial APIs, data validation techniques and GitHub.
 
 ## Project Objectives
 
-- Configure a Python development environment.
-- Establish connectivity with financial data providers.
-- Retrieve historical stock market data.
-- Organize project files using Git and GitHub.
+- Configure and verify the Python environment.
+- Establish financial API connectivity.
 - Compare financial data providers.
+- Retrieve historical data for five stock tickers.
 - Perform data quality and integrity checks.
+- Maintain project files using Git and GitHub.
 
 ## Tools and Technologies
 
@@ -37,39 +37,138 @@ This project establishes a development environment and financial data collection
 - Scikit-learn
 - Requests
 - yfinance
+- pandas_market_calendars 5.7.1
+
+## Installation
+
+Install the required Python libraries:
+
+    python -m pip install pandas numpy matplotlib scikit-learn requests yfinance jupyterlab pandas_market_calendars
 
 ## Data Sources
 
-Alpha Vantage is used for initial API connectivity and historical stock data retrieval. Yahoo Finance is used as an alternative financial data source.
+Yahoo Finance is the primary source for historical stock market data. Alpha Vantage serves as a secondary source and fallback.
+
+Four financial data providers were compared:
+
+- Alpha Vantage
+- Yahoo Finance
+- Nasdaq Data Link
+- FRED
+
+The comparison is documented in docs/SSD.pdf.
 
 ## Project Structure
 
-- data/raw/ — Locally stored financial datasets.
-- scripts/ — Python scripts for API connectivity, data collection and validation.
-- notebooks/ — Jupyter notebooks for environment testing and analysis.
-- outputs/ — Generated analysis results.
-- docs/ — Project documentation and reports.
-- README.md — Project overview and instructions.
-- .gitignore — Excludes sensitive information and unnecessary files.
+    Week1_Tayyaba_Rasool/
+    |-- data/
+    |   |-- raw/
+    |       |-- aapl_sample.csv
+    |       |-- AAPL.csv
+    |       |-- MSFT.csv
+    |       |-- TSLA.csv
+    |       |-- AMZN.csv
+    |       |-- GOOG.csv
+    |-- scripts/
+    |   |-- api_test.py
+    |   |-- yahoo_test.py
+    |   |-- download_data.py
+    |   |-- validate_data.py
+    |-- notebooks/
+    |   |-- environment_test.ipynb
+    |-- docs/
+    |   |-- SSD.pdf
+    |   |-- Data_Validation_Report.pdf
+    |-- outputs/
+    |-- .gitignore
+    |-- AI_Log.txt
+    |-- README.md
 
-## Current Results
+## Execution Instructions
 
-- Successfully configured and verified the development environment.
-- Retrieved 100 daily AAPL trading records using Alpha Vantage.
-- Generated aapl_sample.csv.
-- Successfully retrieved 127 AAPL trading records using Yahoo Finance.
-- Initialized a local Git repository and configured the GitHub remote.
+Run the following commands from the project directory.
+
+Alpha Vantage API test:
+
+    python scripts/api_test.py
+
+Yahoo Finance fallback test:
+
+    python scripts/yahoo_test.py
+
+Download five stock datasets:
+
+    python scripts/download_data.py
+
+Validate downloaded datasets:
+
+    python scripts/validate_data.py
+
+Launch JupyterLab:
+
+    jupyter lab
+
+## Data Collection Results
+
+Historical period: June 12 to December 11, 2026.
+
+| Ticker | Company | Records |
+|---|---|---:|
+| AAPL | Apple | 127 |
+| MSFT | Microsoft | 127 |
+| TSLA | Tesla | 127 |
+| AMZN | Amazon | 127 |
+| GOOG | Alphabet | 127 |
+| Total | Five companies | 635 |
+
+Each dataset contains seven columns:
+Date, Open, High, Low, Close, Adjusted Close and Volume.
+
+## Data Validation
+
+All five datasets contained zero missing values and zero duplicate rows.
+
+Additional validation checks included:
+
+- Invalid and duplicate dates
+- Chronological order
+- Non-positive stock prices
+- Negative trading volumes
+- OHLC price consistency
+- Numerical data types
+- Missing NASDAQ trading sessions
+
+The documented results are available in
+docs/Data_Validation_Report.pdf.
 
 ## Security and Data Management
 
-API keys are entered securely at runtime and are not stored in Python scripts. Financial CSV files are retained locally pending confirmation of redistribution permissions.
+API credentials are entered securely at runtime and are not stored in Python scripts.
+
+The .gitignore file excludes credentials, local configuration files, temporary files and raw CSV datasets.
+
+Financial datasets are retained locally pending confirmation of redistribution permissions.
 
 ## AI-Assisted Project Improvements
 
-AI assistance recommended separating scripts, notebooks, raw datasets, documentation and outputs into dedicated folders. It also recommended excluding credentials, temporary files and local configuration files through .gitignore.
+AI assistance supported project organization, API integration, Python code development, debugging, documentation and data validation.
 
-These recommendations were implemented and checked using Git status.
+The recommendations were implemented and tested locally. AI assistance and manual verification are documented in AI_Log.txt.
+
+## GitHub Repository
+
+https://github.com/664420660cdicollege-coder/Week1_Tayyaba_Rasool
 
 ## Project Status
 
-Environment setup and API connectivity are complete. Financial data source comparison, multi-ticker data collection, data validation and final documentation are in progress.
+- Environment setup: Complete
+- API connectivity: Complete
+- GitHub repository setup: Complete
+- Data source comparison: Prepared
+- Five-ticker data collection: Complete
+- Data validation: Executed
+- Sourcing strategy report: Prepared
+- Data validation report: Prepared
+- Final AI prompt documentation: In progress
+- Provider licensing verification: Pending
+- Final submission packaging: Pending
